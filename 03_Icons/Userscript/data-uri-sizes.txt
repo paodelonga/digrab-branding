@@ -1,0 +1,6 @@
+Userscript icons as data URIs (what @icon, @icon64 or an inline <link rel="icon"> would hold).
+Characters are counted on the complete string, including the data: prefix.
+
+digrab-userscript-icon-16px.png: 281 bytes, 398 characters as base64
+digrab-userscript-icon-64px.png: 1611 bytes, 2170 characters as base64
+digrab-userscript-icon-compact.svg: 464 bytes, 667 characters percent-encoded (spaces as %20), 646 characters as base64
