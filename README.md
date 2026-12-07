@@ -1,10 +1,60 @@
+<p align="center">
+  <img src="06_README-Hero/PNG/digrab-readme-hero.png" alt="Digrab" width="100%">
+</p>
+
 # Digrab brand kit
+
+Everything needed to use the Digrab identity: the symbol, the wordmark, lockups, icons, avatars, social templates, the brand guidelines and the fonts. Digrab is a userscript that turns file-host part pages into direct download links; its code lives in [paodelonga/digrab](https://github.com/paodelonga/digrab).
 
 Version 1.0 · December 2026
 
-Symbol, wordmark, lockups, icons, avatars and templates for Digrab, a userscript that turns file-host part pages into direct download links.
+<table>
+  <tr>
+    <td align="center"><img src="02_Logo/Previews/Lockups/digrab-lockup-horizontal-primary-on-light-preview.png" alt="Horizontal lockup on light" width="100%"></td>
+    <td align="center"><img src="02_Logo/Previews/Lockups/digrab-lockup-horizontal-primary-on-dark-preview.png" alt="Horizontal lockup on dark" width="100%"></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="02_Logo/Previews/Lockups/digrab-lockup-stacked-primary-on-light-preview.png" alt="Stacked lockup" width="60%"></td>
+    <td align="center"><img src="02_Logo/Previews/Lockups/digrab-lockup-horizontal-swapped-on-blue-preview.png" alt="Swapped lockup on blue" width="100%"></td>
+  </tr>
+</table>
 
-The rules are in `01_Brand-Guidelines/Digrab-Brand-Guidelines-v1.0.pdf`. The color values and type settings are in `Digrab-Color-and-Type-Spec-v1.0.pdf`, in the same folder.
+## Start here
+
+1. Read `01_Brand-Guidelines/Digrab-Brand-Guidelines-v1.0.pdf`. It covers the symbol and how it is built, clear space, the wordmark, lockups, color, colorways, the circle tile and avatars, the layout of every template, and the file map.
+2. Find your use in the table below and take the file it names.
+3. For colors and type settings only, `01_Brand-Guidelines/Digrab-Color-and-Type-Spec-v1.0.pdf` is three pages.
+
+To put the icon in the userscript header, convert the two files in `03_Icons/Userscript` to data URIs:
+
+```sh
+printf '// @icon     data:image/png;base64,%s\n'   "$(base64 -w0 03_Icons/Userscript/digrab-userscript-icon-16px.png)"
+printf '// @icon64   data:image/png;base64,%s\n'   "$(base64 -w0 03_Icons/Userscript/digrab-userscript-icon-64px.png)"
+```
+
+## The mark
+
+Three strands of different heights meet in one arrowhead, white on a blue squircle. Each strand stands for one part of a multi-part download. The middle strand sits on the tile's vertical axis and the glyph is centered in the tile. The wordmark is Mona Sans (weight 700, width 110, optical size 72), outlined and spaced by hand, with a rounded-square dot on the i that echoes the tile.
+
+<table>
+  <tr>
+    <td align="center"><img src="02_Logo/Previews/Symbols/digrab-symbol-squircle-primary-preview.png" alt="Symbol, squircle tile" width="100%"><br><sub>Squircle tile</sub></td>
+    <td align="center"><img src="02_Logo/Previews/Symbols/digrab-symbol-circle-primary-preview.png" alt="Symbol, circle tile" width="100%"><br><sub>Circle tile</sub></td>
+    <td align="center"><img src="02_Logo/Previews/Symbols/digrab-symbol-squircle-swapped-preview.png" alt="Symbol, swapped" width="100%"><br><sub>Swapped</sub></td>
+    <td align="center"><img src="02_Logo/Previews/Symbols/digrab-symbol-squircle-reversed-on-dark-preview.png" alt="Symbol, reversed on dark" width="100%"><br><sub>Reversed on dark</sub></td>
+  </tr>
+</table>
+
+## Templates
+
+The README hero, the social cards, the header and the post are layered: open the SVG or the PSD to swap the tagline or the product panel without redrawing anything.
+
+<table>
+  <tr>
+    <td><img src="05_Social/PNG/digrab-social-card-stacked.png" alt="Social card, stacked" width="100%"></td>
+    <td><img src="05_Social/PNG/digrab-social-card-centered.png" alt="Social card, centered" width="100%"></td>
+  </tr>
+</table>
 
 ## Which file for which use
 
@@ -71,7 +121,9 @@ The rules are in `01_Brand-Guidelines/Digrab-Brand-Guidelines-v1.0.pdf`. The col
 - `white`: the whole artwork in white with the glyph painted black (K100), so it reads as a knockout on a black ground (`#000000`), where the previews show it. On a dark page that is not black, use a `*-on-dark` variant. The white wordmark has no knockout and works on any dark ground; `Previews/Wordmarks` shows it on black and, as `*-white-on-dark-preview.png`, on Night.
 - The `black` wordmark is `#000000`, like the symbol and lockups. The `ink` wordmark is `#15171C` in RGB and K100 in CMYK.
 
-## Colors
+## Palette
+
+<img src=".github/readme/palette.png" alt="Digrab color palette" width="100%">
 
 | Name | HEX | RGB | CMYK |
 |---|---|---|---|
@@ -93,6 +145,6 @@ The rules are in `01_Brand-Guidelines/Digrab-Brand-Guidelines-v1.0.pdf`. The col
 
 `02_Logo/Previews/{Lockups,Symbols,Wordmarks}` has one PNG for every SVG in `02_Logo` except the 16 px hand-drawn ones (59 files). Each shows the artwork centered and uncropped on its ground: white, Night, Digrab Blue (`swapped-on-blue`) or black (the one-color `white` files). Files of one layout share a canvas and a scale. Previews are opaque and are not artwork.
 
-## Rights
+## License
 
-Mona Sans is licensed under the SIL Open Font License 1.1 (`08_Fonts`).
+Mona Sans is licensed under the SIL Open Font License 1.1 (`08_Fonts`). The Digrab name, symbol and artwork belong to the owner.
