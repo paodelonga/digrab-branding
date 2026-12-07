@@ -83,6 +83,9 @@ The rules are in `01_Brand-Guidelines/Digrab-Brand-Guidelines-v1.0.pdf`. The col
 | Night | `#0D1117` | 13 17 23 | none (prints as Black) |
 | Cloud | `#E7E9EE` | 231 233 238 | 7 6 3 0 |
 | Slate | `#9AA3B2` | 154 163 178 | 43 32 23 0 |
+| Slate 600 | `#57606A` | 87 96 106 | 0 0 0 70 |
+| Mist | `#D0D7DE` | 208 215 222 | 0 0 0 20 |
+| Haze | `#F3F4F6` | 243 244 246 | 0 0 0 5 |
 | White | `#FFFFFF` | 255 255 255 | 0 0 0 0 |
 | Black | `#000000` | 0 0 0 | 0 0 0 100 |
 
