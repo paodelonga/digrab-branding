@@ -89,7 +89,7 @@ The README hero, the social cards, the header and the post are layered: open the
 04_Avatars/{SVG,PNG}
 05_Social/{SVG-layered,PSD-layered,PNG}   stacked and centered cards, header 1500 x 500, post 1080 x 1080
 06_README-Hero/{SVG-layered,PSD-layered,PNG}
-07_Product-UI/         the two panel states, 3x captures
+07_Product-UI/         the panel states, 3x captures, in English and Portuguese
 08_Fonts/              Mona Sans (variable) and its license
 09_Motion/             symbol animation: WebM, GIF, HTML
 ```
@@ -102,6 +102,7 @@ The README hero, the social cards, the header and the post are layered: open the
 - Lockup variants name their ground: `primary-on-light`, `primary-on-dark`, `swapped-on-blue`, `swapped-on-dark`, `reversed-on-light`, `reversed-on-dark`, plus `black` and `white`. Di-accent lockups exist for the first four; circle lockups for `primary-on-light`, `primary-on-dark`, `black` and `white`.
 - The size in a PNG name is the width in px; for symbols and avatars, the side of the square. `-rgb.pdf` and `-cmyk.pdf` name the color model.
 - Wordmark cuts: `digrab-wordmark-*` (square dot), `digrab-wordmark-round-dot-*`, `digrab-wordmark-small-*` (looser spacing for small sizes). Colors: `black` (`#000000`), `ink` (`#15171C`), `white`, `blue`. PNG at 512, 1024 and 2048 px.
+- `-pt-br` marks the Portuguese README hero and the Portuguese panel captures.
 - Exceptions: `favicon.*`; `digrab-icon-<size>px.png`; `digrab-<name>.png` and `digrab-app-icon-field.svg` in `App-icons`; `digrab-userscript-icon-*`; `*-16px-hand-drawn.*`; small lockups `digrab-lockup-horizontal-small-<tile height>px-<on-light|on-dark>[-2x].<ext>`; previews `<artwork name>-preview.png`.
 
 ## Formats
